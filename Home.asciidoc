@@ -1,0 +1,12 @@
+Welcome to the braket_work wiki!
+The primary purpose of this repository is to have a place to capture my learning of quantum computation.
+I became fascinated with the idea of learning via the YouTube content curated by Anastasia Marchenkova, the videos make quantum computing seem approachable and something I may be capable of learning here is an example: https://www.youtube.com/watch?v=rcCWcERVM_I
+
+From the standpoint of how to get started, similar to another deep dive learning experience in exploring Amazon Alexa devices, AWS allows some free usage tiers, and back in the day if you published actual applications they would supply generous cloud credits.
+Having at one point having a dozen applications published I had accumulated a good supply of free usage.
+
+This brings me to the introduction of this repository, Amazon Braket is a collection of cloud-based services such as Jupyter notebooks, powerful classical computers to run simulations on and a large assortment of actual hardware devices spanning locations like Toronto, London, California, Boston and more.
+
+There is a good amount of resources both in articles, blog posts, videos, etc. to allow you to get somewhat started, this collection is my collection of what I have used so far.
+
+I will add more to the wiki, but in the between time review the readme's look through the ipynb and python code, and start your own journey. 
